@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saffron Ember — Premium Indian Fusion Restaurant</title>
+  <meta name="description" content="Where Tradition Meets Fire. A premium Indian fusion dining experience blending ancient flavors with contemporary artistry.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <a href="#" class="nav-logo" data-page="home">
+    <span class="nav-logo-main">SAFFRON EMBER</span>
+    <span class="nav-logo-sub">Premium Indian Fusion</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#" data-page="home" class="active">Home</a></li>
+    <li><a href="#" data-page="about">About</a></li>
+    <li><a href="#" data-page="menu">Menu</a></li>
+    <li><a href="#" data-page="gallery">Gallery</a></li>
+    <li><a href="#" data-page="contact">Contact</a></li>
+    <li><a href="#" data-page="reservation" class="nav-cta">Reserve Table</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== HOME PAGE ===== -->
+<div id="home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-texture"></div>
+    <div class="hero-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-eyebrow">Est. 2019 · New Delhi & Mumbai</span>
+      <h1 class="hero-title">
+        Where <em>Tradition</em><br>
+        <span class="line-fire">Meets Fire</span>
+      </h1>
+      <div class="hero-divider">
+        <div class="hero-divider-line"></div>
+        <div class="hero-divider-diamond"></div>
+        <div class="hero-divider-line"></div>
+      </div>
+      <p class="hero-tagline">"An odyssey of spice, flame, and artistry"</p>
+      <p class="hero-desc">A sanctuary where centuries of Indian culinary heritage converge with the bold vision of contemporary fine dining. Every dish tells a story of land, fire, and memory.</p>
+      <div class="hero-actions">
+        <a href="#" data-page="reservation" class="btn-primary"><span>Reserve Your Table</span></a>
+        <a href="#" data-page="menu" class="btn-outline">Explore the Menu</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Discover</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- FEATURED DISHES -->
+  <section class="section dishes-section">
+    <div class="dishes-header fade-in">
+      <span class="section-label">Chef's Selection</span>
+      <h2 class="section-title" style="text-align:center">Crafted with <em>Devotion</em></h2>
+      <p class="section-desc" style="text-align:center; margin:0 auto">Each plate is an act of reverence — to the spice routes, to the soil, to the generations of hands that perfected these recipes.</p>
+    </div>
+    <div class="dishes-grid">
+      <div class="dish-card fade-in" style="transition-delay:0.1s">
+        <img class="dish-img" src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&q=80" alt="Butter Chicken Deluxe" loading="lazy">
+        <div class="dish-overlay"></div>
+        <div class="dish-info">
+          <span class="dish-tag">Chef's Pride</span>
+          <div class="dish-name">Butter Chicken Deluxe</div>
+          <div class="dish-desc">Slow-roasted tandoori chicken in a velvety tomato-fenugreek reduction, finished with cold-pressed cream and saffron.</div>
+          <div class="dish-price">₹ 680</div>
+        </div>
+      </div>
+      <div class="dish-card fade-in" style="transition-delay:0.2s">
+        <img class="dish-img" src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600&q=80" alt="Tandoori Paneer Bites" loading="lazy">
+        <div class="dish-overlay"></div>
+        <div class="dish-info">
+          <span class="dish-tag">Starter</span>
+          <div class="dish-name">Tandoori Paneer Bites</div>
+          <div class="dish-desc">Charred at 400°C, served with mint-kokum chutney.</div>
+          <div class="dish-price">₹ 380</div>
+        </div>
+      </div>
+      <div class="dish-card fade-in" style="transition-delay:0.3s">
+        <img class="dish-img" src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&q=80" alt="Hyderabadi Biryani" loading="lazy">
+        <div class="dish-overlay"></div>
+        <div class="dish-info">
+          <span class="dish-tag">Signature</span>
+          <div class="dish-name">Hyderabadi Biryani</div>
+          <div class="dish-desc">Dum-cooked in clay pot with aged basmati.</div>
+          <div class="dish-price">₹ 520</div>
+        </div>
+      </div>
+      <div class="dish-card fade-in" style="transition-delay:0.35s">
+        <img class="dish-img" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Gulab Jamun Cheesecake" loading="lazy">
+        <div class="dish-overlay"></div>
+        <div class="dish-info">
+          <span class="dish-tag">Dessert</span>
+          <div class="dish-name">Gulab Jamun Cheesecake</div>
+          <div class="dish-desc">East meets West in the most indulgent way.</div>
+          <div class="dish-price">₹ 320</div>
+        </div>
+      </div>
+      <div class="dish-card fade-in" style="transition-delay:0.4s">
+        <img class="dish-img" src="https://images.unsplash.com/photo-1631452180539-96aca7d48617?w=600&q=80" alt="Lamb Rogan Josh" loading="lazy">
+        <div class="dish-overlay"></div>
+        <div class="dish-info">
+          <span class="dish-tag">Main Course</span>
+          <div class="dish-name">Lamb Rogan Josh</div>
+          <div class="dish-desc">Kashmiri spice-braised lamb, 8-hour slow cook.</div>
+          <div class="dish-price">₹ 780</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:3rem;" class="fade-in">
+      <a href="#" data-page="menu" class="btn-outline">View Full Menu</a>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW -->
+  <section class="section" style="background:var(--dark);">
+    <div class="about-preview">
+      <div class="about-preview-text fade-in">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Born from <em>Spice</em><br>and Flame</h2>
+        <p class="section-desc" style="margin-bottom:1.5rem">Saffron Ember was founded on a single conviction: that Indian cuisine, in all its layered complexity, deserves the stage it was always meant to command.</p>
+        <p class="section-desc">Chef Arjun Mehra trained under masters in Lucknow and Lyon before returning to reimagine the food of his childhood through a fine-dining lens.</p>
+        <div class="about-values">
+          <div class="about-value"><div class="about-value-dot"></div><span class="about-value-text">Seasonal Ingredients</span></div>
+          <div class="about-value"><div class="about-value-dot"></div><span class="about-value-text">Heritage Recipes</span></div>
+          <div class="about-value"><div class="about-value-dot"></div><span class="about-value-text">Modern Technique</span></div>
+        </div>
+        <div style="margin-top:2.5rem">
+          <a href="#" data-page="about" class="btn-primary"><span>Our Full Story</span></a>
+        </div>
+      </div>
+      <div class="about-preview-visual fade-in" style="transition-delay:0.2s">
+        <img class="about-img-main" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Restaurant Interior" loading="lazy">
+        <img class="about-img-accent" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80" alt="Chef at work" loading="lazy">
+        <div class="about-stat-bar">
+          <span class="about-stat-num">98%</span>
+          <span class="about-stat-label">Guest Satisfaction</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section style="background:var(--dark-surface); border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:4rem 5vw;">
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); max-width:1000px; margin:0 auto; text-align:center; gap:2rem;" class="fade-in">
+      <div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:3rem; font-weight:300; color:var(--saffron); line-height:1;">5+</div>
+        <div style="font-size:0.65rem; letter-spacing:0.3em; text-transform:uppercase; color:var(--text-muted); margin-top:0.5rem;">Years of Excellence</div>
+      </div>
+      <div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:3rem; font-weight:300; color:var(--saffron); line-height:1;">42</div>
+        <div style="font-size:0.65rem; letter-spacing:0.3em; text-transform:uppercase; color:var(--text-muted); margin-top:0.5rem;">Signature Dishes</div>
+      </div>
+      <div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:3rem; font-weight:300; color:var(--saffron); line-height:1;">3</div>
+        <div style="font-size:0.65rem; letter-spacing:0.3em; text-transform:uppercase; color:var(--text-muted); margin-top:0.5rem;">Award Nominations</div>
+      </div>
+      <div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:3rem; font-weight:300; color:var(--saffron); line-height:1;">12K+</div>
+        <div style="font-size:0.65rem; letter-spacing:0.3em; text-transform:uppercase; color:var(--text-muted); margin-top:0.5rem;">Happy Guests</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section">
+    <div class="testimonials-inner">
+      <div class="testimonials-header fade-in">
+        <span class="section-label">Voices</span>
+        <h2 class="section-title">What Our Guests <em>Say</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in" style="transition-delay:0.1s">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The Butter Chicken at Saffron Ember redefined what I thought this dish could be. Silky, complex, and unforgettable. It is an experience I will cherish."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">P</div>
+            <div>
+              <div class="testimonial-name">Priya Sharma</div>
+              <div class="testimonial-role">Food Critic, Mumbai Mirror</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in" style="transition-delay:0.2s">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Saffron Ember occupies a rare space — deeply respectful of tradition, yet audaciously creative. The dal makhani alone is worth crossing the city for."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">R</div>
+            <div>
+              <div class="testimonial-name">Rahul Verma</div>
+              <div class="testimonial-role">Culinary Enthusiast & Blogger</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in" style="transition-delay:0.3s">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Every anniversary, this is where we come. The ambiance whispers luxury while the food shouts soul. Flawless service, immaculate flavors."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div>
+              <div class="testimonial-name">Ananya & Karan Mehta</div>
+              <div class="testimonial-role">Regular Guests since 2020</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="cta-inner fade-in">
+      <span class="section-label" style="display:block;text-align:center;padding:0;margin-bottom:1.5rem;">Begin the Experience</span>
+      <h2 class="cta-title">A Table Awaits You<br><em style="font-family:'Cormorant Garamond',serif; font-style:italic; color:var(--saffron-light);">Tonight</em></h2>
+      <p class="cta-desc">Whether it's an intimate dinner for two or a celebration with family, we craft each visit with the same devotion that goes into every dish.</p>
+      <div class="cta-actions">
+        <a href="#" data-page="reservation" class="btn-primary"><span>Reserve a Table</span></a>
+        <a href="#" data-page="contact" class="btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">SAFFRON EMBER</div>
+        <div class="footer-brand-sub">Premium Indian Fusion</div>
+        <p class="footer-brand-desc">Where ancient spice routes meet modern culinary vision. A sanctuary of flavor in the heart of the city.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <ul class="footer-links">
+          <li><a href="#" data-page="home">Home</a></li>
+          <li><a href="#" data-page="about">About Us</a></li>
+          <li><a href="#" data-page="menu">Our Menu</a></li>
+          <li><a href="#" data-page="gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Visit</div>
+        <ul class="footer-links">
+          <li><a href="#" data-page="reservation">Reserve Table</a></li>
+          <li><a href="#" data-page="contact">Contact Us</a></li>
+          <li><a href="#">Private Dining</a></li>
+          <li><a href="#">Events</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Hours</div>
+        <ul class="footer-links">
+          <li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Lunch: 12PM – 3PM</li>
+          <li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Dinner: 7PM – 11PM</li>
+          <li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;margin-top:0.5rem;">Monday Closed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2024 Saffron Ember. All rights reserved.</span>
+      <span class="footer-tagline">"Where Tradition Meets Fire"</span>
+    </div>
+  </footer>
+
+</div>
+
+<!-- ===== ABOUT PAGE ===== -->
+<div id="about" class="page">
+  <div class="about-hero">
+    <div class="about-hero-content">
+      <span class="section-label">Our Story</span>
+      <h1 class="about-hero-title">The <em style="font-style:italic;color:var(--saffron);">Soul</em><br>Behind the<br>Smoke</h1>
+    </div>
+  </div>
+
+  <section class="section" style="background:var(--dark);">
+    <div class="about-story">
+      <div class="about-story-sidebar fade-in">
+        <div class="about-story-sticky">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80" alt="Chef Arjun Mehra" style="width:100%;aspect-ratio:3/4;object-fit:cover;margin-bottom:1.5rem;">
+          <div class="about-quote">"I cook from memory — of my grandmother's kitchen, of monsoon evenings and clay pots."</div>
+          <div style="font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--saffron);">— Chef Arjun Mehra</div>
+        </div>
+      </div>
+      <div class="about-story-body fade-in" style="transition-delay:0.15s">
+        <p>Saffron Ember was born in 2019 in a small industrial kitchen in Bandra, Mumbai, with nothing but a vision and a masala dabba filled with spices sourced directly from Kerala, Rajasthan, and Kashmir. Chef Arjun Mehra — a Lucknow native who trained in Lyon and staged in Copenhagen — wanted to bring the full depth of Indian cuisine to a fine dining format.</p>
+        <p>"Indian food is the most complex culinary tradition in the world," he says. "Twenty-eight states, thousands of microclimates, generations of technique layered upon technique. I wanted to honor that, not flatten it."</p>
+        <h3>The Fusion Philosophy</h3>
+        <p>At Saffron Ember, fusion never means confusion. Each dish pairs an ancient Indian flavor principle — char, fat, acid, ferment — with a contemporary technique. The Gulab Jamun Cheesecake emerged from a three-month experiment in balancing rose water with Philadelphia-style cream. The Lamb Rogan Josh takes eight hours and uses three forms of red pepper.</p>
+        <p>The result is food that surprises while feeling deeply familiar — a conversation between heritage and curiosity, served on handcrafted ceramics from Jaipur.</p>
+        <h3>The Space</h3>
+        <p>Our dining rooms evoke the haveli courtyards of old Delhi — arched doorways, warm copper lighting, hand-woven textiles — elevated with minimalist furniture and whisper-quiet acoustics. We designed a place where every sense is engaged but never overwhelmed.</p>
+        <p>There are forty-two seats. Always intimate. Always intentional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section style="padding:0 5vw 6rem; background:var(--dark);">
+    <div class="about-pillars fade-in">
+      <div class="pillar">
+        <span class="pillar-icon">🌾</span>
+        <div class="pillar-title">Farm Direct</div>
+        <p class="pillar-desc">Every vegetable, herb, and spice traced to the source. No shortcuts, no compromises on provenance.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-icon">🔥</span>
+        <div class="pillar-title">Live Fire</div>
+        <p class="pillar-desc">Our tandoor burns at 480°C. We believe fire is a flavor, not just a technique.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-icon">✦</span>
+        <div class="pillar-title">Seasonal Menu</div>
+        <p class="pillar-desc">The menu changes with the harvest. What's best today shapes what we cook tomorrow.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section" style="background:var(--dark-surface); padding-top:5rem;">
+    <div style="max-width:1200px;margin:0 auto;">
+      <div class="fade-in" style="margin-bottom:3rem;">
+        <span class="section-label">The Team</span>
+        <h2 class="section-title">The Hands <em>Behind</em><br>Every Dish</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card fade-in" style="transition-delay:0.1s">
+          <img class="team-photo" src="https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?w=500&q=80" alt="Chef Arjun Mehra">
+          <div class="team-name">Arjun Mehra</div>
+          <div class="team-role">Executive Chef & Founder</div>
+        </div>
+        <div class="team-card fade-in" style="transition-delay:0.2s">
+          <img class="team-photo" src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=500&q=80" alt="Chef Nisha Rao">
+          <div class="team-name">Nisha Rao</div>
+          <div class="team-role">Pastry & Desserts Chef</div>
+        </div>
+        <div class="team-card fade-in" style="transition-delay:0.3s">
+          <img class="team-photo" src="https://images.unsplash.com/photo-1583394293214-0d5b8b6d2d9d?w=500&q=80" alt="Kabir Singh">
+          <div class="team-name">Kabir Singh</div>
+          <div class="team-role">Head Sommelier</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">SAFFRON EMBER</div>
+        <div class="footer-brand-sub">Premium Indian Fusion</div>
+        <p class="footer-brand-desc">Where ancient spice routes meet modern culinary vision.</p>
+      </div>
+      <div><div class="footer-col-title">Navigate</div><ul class="footer-links"><li><a href="#" data-page="home">Home</a></li><li><a href="#" data-page="menu">Menu</a></li><li><a href="#" data-page="gallery">Gallery</a></li></ul></div>
+      <div><div class="footer-col-title">Visit</div><ul class="footer-links"><li><a href="#" data-page="reservation">Reserve Table</a></li><li><a href="#" data-page="contact">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">Hours</div><ul class="footer-links"><li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Lunch: 12PM – 3PM</li><li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Dinner: 7PM – 11PM</li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2024 Saffron Ember. All rights reserved.</span>
+      <span class="footer-tagline">"Where Tradition Meets Fire"</span>
+    </div>
+  </footer>
+</div>
+
+<!-- ===== MENU PAGE ===== -->
+<div id="menu" class="page">
+  <div class="menu-hero">
+    <div>
+      <span class="section-label">Curated Flavors</span>
+      <h1 class="menu-hero-title">The <em style="font-style:italic;color:var(--saffron);">Carta</em></h1>
+    </div>
+  </div>
+
+  <!-- MENU NAV -->
+  <nav class="menu-nav">
+    <button class="menu-nav-btn active" data-cat="starters">🔥 Starters</button>
+    <button class="menu-nav-btn" data-cat="mains">🍛 Main Course</button>
+    <button class="menu-nav-btn" data-cat="breads">🍞 Breads & Rice</button>
+    <button class="menu-nav-btn" data-cat="desserts">🍰 Desserts</button>
+    <button class="menu-nav-btn" data-cat="drinks">🥤 Beverages</button>
+  </nav>
+
+  <!-- STARTERS -->
+  <div class="menu-category active" id="menu-starters">
+    <div class="menu-category-header fade-in">
+      <span class="menu-category-icon">🔥</span>
+      <div class="menu-category-title">Starters</div>
+      <div class="menu-category-desc">Small plates, large impressions. Each one a window into the journey ahead.</div>
+    </div>
+    <div class="menu-items fade-in">
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Tandoori Paneer Bites</div>
+          <div class="menu-item-desc">Handset cottage cheese cubes marinated in smoked paprika, mustard oil, and fenugreek. Charred in the tandoor at 400°C, served with mint-kokum chutney and pickled onion rings.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag chef">Chef's Pick</span></div>
+        </div>
+        <div class="menu-item-price">₹ 380</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Chicken Malai Tikka</div>
+          <div class="menu-item-desc">Free-range chicken breast marinated overnight in cream cheese, cashew paste, and mace. Slow-roasted for a gentle, ivory char. Accompanied by a green herb reduction.</div>
+          <div class="menu-item-tags"><span class="menu-tag chef">Chef's Pick</span><span class="menu-tag new">New</span></div>
+        </div>
+        <div class="menu-item-price">₹ 440</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Crispy Lotus Stem Honey Chilli</div>
+          <div class="menu-item-desc">Thinly sliced lotus stems, double-fried to a glass-like crisp. Tossed in a roasted sesame, tamarind-honey glaze with a finish of bird's eye chilli.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag spicy">Spicy</span></div>
+        </div>
+        <div class="menu-item-price">₹ 360</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Gilafi Seekh Kebab</div>
+          <div class="menu-item-desc">Minced lamb with raw papaya, charcoal-infused onion, and Kashmiri deggi mirch. Presented on skewers with a warm roomali roti.</div>
+          <div class="menu-item-tags"><span class="menu-tag spicy">Spicy</span></div>
+        </div>
+        <div class="menu-item-price">₹ 480</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Amuse Bouche of the Day</div>
+          <div class="menu-item-desc">A single-bite creation from Chef Arjun, changing daily with the market. Ask your server for today's inspiration.</div>
+          <div class="menu-item-tags"><span class="menu-tag chef">Chef's Pick</span></div>
+        </div>
+        <div class="menu-item-price">₹ 180</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Burrata & Chaat Masala</div>
+          <div class="menu-item-desc">Italian burrata served on a bed of tangy pomegranate seeds, cumin-dusted crispy rice, and a drizzle of tamarind oil.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag new">New</span></div>
+        </div>
+        <div class="menu-item-price">₹ 520</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAINS -->
+  <div class="menu-category" id="menu-mains">
+    <div class="menu-category-header fade-in">
+      <span class="menu-category-icon">🍛</span>
+      <div class="menu-category-title">Main Course</div>
+      <div class="menu-category-desc">The heart of the table. Slow, deliberate, deeply layered.</div>
+    </div>
+    <div class="menu-items fade-in">
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Butter Chicken Deluxe</div>
+          <div class="menu-item-desc">Tandoori chicken in velvety tomato-fenugreek reduction, finished with cold-pressed cream, saffron strands, and a whisper of dried rose petals.</div>
+          <div class="menu-item-tags"><span class="menu-tag chef">Chef's Pride</span></div>
+        </div>
+        <div class="menu-item-price">₹ 680</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Dal Makhani (Slow Cooked)</div>
+          <div class="menu-item-desc">Whole black lentils simmered for 14 hours over a wood fire. Finished with a double cream reduction and tempering of cumin and garlic.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag chef">Chef's Pick</span></div>
+        </div>
+        <div class="menu-item-price">₹ 480</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Paneer Lababdar</div>
+          <div class="menu-item-desc">Fresh cottage cheese in a charred onion-tomato gravy enriched with cashew cream and kasoori methi. A dish of quiet luxury.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span></div>
+        </div>
+        <div class="menu-item-price">₹ 540</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Lamb Rogan Josh</div>
+          <div class="menu-item-desc">Kashmiri slow-braised lamb shoulder, 8-hour cook with Kashmiri chilli, anise seed, and brown cardamom. Rich, layered, transformative.</div>
+          <div class="menu-item-tags"><span class="menu-tag spicy">Medium Spice</span><span class="menu-tag chef">Chef's Pick</span></div>
+        </div>
+        <div class="menu-item-price">₹ 780</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Murg Makhani Black Edition</div>
+          <div class="menu-item-desc">Our signature served with activated charcoal naan and truffle-spiced cream. A theatrical upgrade of an icon.</div>
+          <div class="menu-item-tags"><span class="menu-tag new">New</span><span class="menu-tag chef">Chef's Pick</span></div>
+        </div>
+        <div class="menu-item-price">₹ 880</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Prawn Malabari Curry</div>
+          <div class="menu-item-desc">Tiger prawns in a Kerala coconut-mustard seed reduction with raw mango. Served with appam.</div>
+          <div class="menu-item-tags"><span class="menu-tag spicy">Spicy</span></div>
+        </div>
+        <div class="menu-item-price">₹ 840</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BREADS & RICE -->
+  <div class="menu-category" id="menu-breads">
+    <div class="menu-category-header fade-in">
+      <span class="menu-category-icon">🍞</span>
+      <div class="menu-category-title">Breads & Rice</div>
+      <div class="menu-category-desc">The perfect companion. Every grain, every fold, matters.</div>
+    </div>
+    <div class="menu-items fade-in">
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Garlic Butter Naan</div>
+          <div class="menu-item-desc">Hand-stretched wheat dough baked on the inner wall of the tandoor. Finished with cold cultured butter and fried garlic chips.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span></div>
+        </div>
+        <div class="menu-item-price">₹ 120</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Cheese Stuffed Kulcha</div>
+          <div class="menu-item-desc">Leavened bread stuffed with a blend of young cheddar, green chilli, and fresh coriander. Baked and glazed with kalonji butter.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag chef">Chef's Pick</span></div>
+        </div>
+        <div class="menu-item-price">₹ 180</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Hyderabadi Biryani — Vegetable</div>
+          <div class="menu-item-desc">Aged basmati dum-cooked with seasonal vegetables, fried onions, saffron milk, and whole spices in a sealed clay handi.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span></div>
+        </div>
+        <div class="menu-item-price">₹ 420</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Hyderabadi Biryani — Chicken</div>
+          <div class="menu-item-desc">Marinated free-range chicken pieces slow-cooked in a saffron-rose water biryani. Served with salan and raita.</div>
+          <div class="menu-item-tags"><span class="menu-tag chef">Chef's Pick</span></div>
+        </div>
+        <div class="menu-item-price">₹ 560</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Laccha Paratha</div>
+          <div class="menu-item-desc">Flaky, multi-layered whole wheat flatbread with a ghost butter finish. Light yet deeply satisfying.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span></div>
+        </div>
+        <div class="menu-item-price">₹ 100</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Saffron Pulao</div>
+          <div class="menu-item-desc">Steamed basmati perfumed with Iranian saffron, fried cashews, and golden raisins. Simple perfection.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span></div>
+        </div>
+        <div class="menu-item-price">₹ 280</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DESSERTS -->
+  <div class="menu-category" id="menu-desserts">
+    <div class="menu-category-header fade-in">
+      <span class="menu-category-icon">🍰</span>
+      <div class="menu-category-title">Desserts</div>
+      <div class="menu-category-desc">The final act. Sweet, nostalgic, and surprising.</div>
+    </div>
+    <div class="menu-items fade-in">
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Gulab Jamun Cheesecake</div>
+          <div class="menu-item-desc">New York-style baked cheesecake infused with gulab jamun syrup, rose water, and cardamom. Topped with a warm jamun compote and pistachio crumble.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag chef">Signature</span></div>
+        </div>
+        <div class="menu-item-price">₹ 320</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Saffron Rasmalai</div>
+          <div class="menu-item-desc">Soft chenna dumplings soaked in saffron-scented rabri, garnished with candied pistachios and edible rose petals. Served chilled.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag chef">Chef's Pick</span></div>
+        </div>
+        <div class="menu-item-price">₹ 280</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Chocolate Lava Cake</div>
+          <div class="menu-item-desc">Dark Valrhona chocolate fondant with a molten center of cardamom ganache. Served with saffron vanilla ice cream and a candied fennel garnish.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span></div>
+        </div>
+        <div class="menu-item-price">₹ 340</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Kulfi Trilogy</div>
+          <div class="menu-item-desc">Three miniature kulfis on silver skewers: classic malai, paan and gulkand, and seasonal mango with chilli sugar.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag new">New</span></div>
+        </div>
+        <div class="menu-item-price">₹ 300</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BEVERAGES -->
+  <div class="menu-category" id="menu-drinks">
+    <div class="menu-category-header fade-in">
+      <span class="menu-category-icon">🥤</span>
+      <div class="menu-category-title">Beverages</div>
+      <div class="menu-category-desc">From dawn-spiced teas to evening mocktail theater.</div>
+    </div>
+    <div class="menu-items fade-in">
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Mango Lassi</div>
+          <div class="menu-item-desc">Alphonso mango pulp blended with whole-milk dahi, raw sugar, and a pinch of black salt. Thick, cold, and deeply satisfying.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span></div>
+        </div>
+        <div class="menu-item-price">₹ 180</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Masala Chai</div>
+          <div class="menu-item-desc">Our house blend of Assam CTC tea steeped with whole ginger, green cardamom, cinnamon, and clove. Served in a copper kulhad.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag chef">Signature</span></div>
+        </div>
+        <div class="menu-item-price">₹ 120</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Fresh Lime Soda</div>
+          <div class="menu-item-desc">Hand-pressed lime over chaat masala, black salt, and a choice of sparkling or still. Sweet or salted. The quintessential Indian refresher.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span></div>
+        </div>
+        <div class="menu-item-price">₹ 100</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Signature Mocktail: Ember Sunset</div>
+          <div class="menu-item-desc">Beet and pomegranate reduction with cardamom syrup, fresh lime, and a tamarind-chipotle salt rim. Non-alcoholic, endlessly complex.</div>
+          <div class="menu-item-tags"><span class="menu-tag new">New</span><span class="menu-tag chef">Chef's Pick</span></div>
+        </div>
+        <div class="menu-item-price">₹ 240</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Rose & Lychee Spritz</div>
+          <div class="menu-item-desc">Rose water, lychee juice, fresh mint, and sparkling water. Light, floral, and perfect before a meal.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span></div>
+        </div>
+        <div class="menu-item-price">₹ 200</div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item-info">
+          <div class="menu-item-name">Thandai Cold Brew</div>
+          <div class="menu-item-desc">Traditional Holi thandai spice blend — almonds, rose, vetiver, pepper — cold-brewed with whole milk for 12 hours. Strained and chilled.</div>
+          <div class="menu-item-tags"><span class="menu-tag veg">Veg</span><span class="menu-tag new">Seasonal</span></div>
+        </div>
+        <div class="menu-item-price">₹ 220</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-brand-name">SAFFRON EMBER</div><div class="footer-brand-sub">Premium Indian Fusion</div><p class="footer-brand-desc">Where ancient spice routes meet modern culinary vision.</p></div>
+      <div><div class="footer-col-title">Navigate</div><ul class="footer-links"><li><a href="#" data-page="home">Home</a></li><li><a href="#" data-page="about">About</a></li><li><a href="#" data-page="gallery">Gallery</a></li></ul></div>
+      <div><div class="footer-col-title">Visit</div><ul class="footer-links"><li><a href="#" data-page="reservation">Reserve Table</a></li><li><a href="#" data-page="contact">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">Hours</div><ul class="footer-links"><li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Lunch: 12PM – 3PM</li><li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Dinner: 7PM – 11PM</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span class="footer-copy">© 2024 Saffron Ember. All rights reserved.</span><span class="footer-tagline">"Where Tradition Meets Fire"</span></div>
+  </footer>
+</div>
+
+<!-- ===== GALLERY PAGE ===== -->
+<div id="gallery" class="page">
+  <div class="gallery-hero">
+    <div>
+      <span class="section-label">Visual Stories</span>
+      <h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,7vw,6rem);font-weight:300;line-height:0.95;color:var(--white);">Through the <em style="font-style:italic;color:var(--saffron);">Lens</em></h1>
+    </div>
+  </div>
+
+  <div class="gallery-filter">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="food">Food</button>
+    <button class="filter-btn" data-filter="ambiance">Ambiance</button>
+    <button class="filter-btn" data-filter="kitchen">Kitchen</button>
+  </div>
+
+  <div class="gallery-masonry" style="padding:2px 2px;">
+    <div class="gallery-item" data-cat="food"><img class="gallery-img" src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=80" alt="Butter Chicken"><div class="gallery-item-overlay"><span class="gallery-item-caption">Butter Chicken Deluxe</span></div></div>
+    <div class="gallery-item" data-cat="ambiance"><img class="gallery-img" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Dining Room"><div class="gallery-item-overlay"><span class="gallery-item-caption">The Main Dining Room</span></div></div>
+    <div class="gallery-item" data-cat="food"><img class="gallery-img" src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600&q=80" alt="Paneer Tikka"><div class="gallery-item-overlay"><span class="gallery-item-caption">Tandoori Paneer Bites</span></div></div>
+    <div class="gallery-item" data-cat="kitchen"><img class="gallery-img" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Chef at Work"><div class="gallery-item-overlay"><span class="gallery-item-caption">The Art of Preparation</span></div></div>
+    <div class="gallery-item" data-cat="food"><img class="gallery-img" src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&q=80" alt="Biryani"><div class="gallery-item-overlay"><span class="gallery-item-caption">Hyderabadi Biryani</span></div></div>
+    <div class="gallery-item" data-cat="ambiance"><img class="gallery-img" src="https://images.unsplash.com/photo-1544148103-0773bf10d330?w=600&q=80" alt="Candlelight"><div class="gallery-item-overlay"><span class="gallery-item-caption">Evening Ambiance</span></div></div>
+    <div class="gallery-item" data-cat="food"><img class="gallery-img" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Dessert"><div class="gallery-item-overlay"><span class="gallery-item-caption">Gulab Jamun Cheesecake</span></div></div>
+    <div class="gallery-item" data-cat="kitchen"><img class="gallery-img" src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80" alt="Chef"><div class="gallery-item-overlay"><span class="gallery-item-caption">Chef Arjun Mehra</span></div></div>
+    <div class="gallery-item" data-cat="food"><img class="gallery-img" src="https://images.unsplash.com/photo-1631452180539-96aca7d48617?w=600&q=80" alt="Lamb Rogan Josh"><div class="gallery-item-overlay"><span class="gallery-item-caption">Lamb Rogan Josh</span></div></div>
+    <div class="gallery-item" data-cat="ambiance"><img class="gallery-img" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Bar Area"><div class="gallery-item-overlay"><span class="gallery-item-caption">The Lounge Bar</span></div></div>
+    <div class="gallery-item" data-cat="food"><img class="gallery-img" src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&q=80" alt="Spices"><div class="gallery-item-overlay"><span class="gallery-item-caption">The Spice Palette</span></div></div>
+    <div class="gallery-item" data-cat="ambiance"><img class="gallery-img" src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=600&q=80" alt="Private Dining"><div class="gallery-item-overlay"><span class="gallery-item-caption">Private Dining Room</span></div></div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-brand-name">SAFFRON EMBER</div><div class="footer-brand-sub">Premium Indian Fusion</div><p class="footer-brand-desc">Where ancient spice routes meet modern culinary vision.</p></div>
+      <div><div class="footer-col-title">Navigate</div><ul class="footer-links"><li><a href="#" data-page="home">Home</a></li><li><a href="#" data-page="menu">Menu</a></li><li><a href="#" data-page="about">About</a></li></ul></div>
+      <div><div class="footer-col-title">Visit</div><ul class="footer-links"><li><a href="#" data-page="reservation">Reserve Table</a></li><li><a href="#" data-page="contact">Contact</a></li></ul></div>
+      <div><div class="footer-col-title">Hours</div><ul class="footer-links"><li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Lunch: 12PM – 3PM</li><li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Dinner: 7PM – 11PM</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span class="footer-copy">© 2024 Saffron Ember. All rights reserved.</span><span class="footer-tagline">"Where Tradition Meets Fire"</span></div>
+  </footer>
+</div>
+
+<!-- ===== RESERVATION PAGE ===== -->
+<div id="reservation" class="page">
+  <div class="reservation-layout">
+    <div class="reservation-info">
+      <div class="reservation-info-inner">
+        <span class="section-label">Book Your Experience</span>
+        <h1 class="reservation-info-title">Reserve<br><em style="font-style:italic;color:var(--saffron);">Your</em><br>Table</h1>
+        <p style="font-size:0.88rem;font-weight:300;color:var(--text-muted);line-height:1.9;margin-top:1.5rem;max-width:380px;">We keep only 42 seats. Reservations are how we ensure every guest receives the full Saffron Ember experience — unhurried, personal, and extraordinary.</p>
+        <div class="reservation-details">
+          <div class="reservation-detail-item">
+            <span class="detail-icon">📍</span>
+            <div>
+              <div class="detail-label">Location</div>
+              <div class="detail-value">14, Linking Road, Bandra West<br>Mumbai 400050 & Connaught Place, New Delhi</div>
+            </div>
+          </div>
+          <div class="reservation-detail-item">
+            <span class="detail-icon">🕐</span>
+            <div>
+              <div class="detail-label">Dining Hours</div>
+              <div class="detail-value">Lunch: 12:00 PM – 3:00 PM<br>Dinner: 7:00 PM – 11:00 PM<br>Closed Mondays</div>
+            </div>
+          </div>
+          <div class="reservation-detail-item">
+            <span class="detail-icon">📞</span>
+            <div>
+              <div class="detail-label">Reservations</div>
+              <div class="detail-value">+91 22 4567 8900<br>reservations@saffronember.in</div>
+            </div>
+          </div>
+          <div class="reservation-detail-item">
+            <span class="detail-icon">✨</span>
+            <div>
+              <div class="detail-label">Private Dining</div>
+              <div class="detail-value">Available for groups of 8+<br>Chef's table experiences on request</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reservation-form-wrap">
+      <div class="form-title">Secure your seat at the table</div>
+      <form id="reservation-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">First Name</label>
+            <input class="form-input" type="text" placeholder="Your first name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Last Name</label>
+            <input class="form-input" type="text" placeholder="Your last name" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Email</label>
+            <input class="form-input" type="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone</label>
+            <input class="form-input" type="tel" placeholder="+91 XXXXX XXXXX" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Date</label>
+            <input class="form-input" type="date" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Time</label>
+            <select class="form-select" required>
+              <option value="">Select time</option>
+              <option>12:00 PM</option><option>12:30 PM</option>
+              <option>1:00 PM</option><option>1:30 PM</option>
+              <option>2:00 PM</option><option>2:30 PM</option>
+              <option>7:00 PM</option><option>7:30 PM</option>
+              <option>8:00 PM</option><option>8:30 PM</option>
+              <option>9:00 PM</option><option>9:30 PM</option>
+              <option>10:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Number of Guests</label>
+            <select class="form-select" required>
+              <option value="">Select guests</option>
+              <option>1 Guest</option><option>2 Guests</option>
+              <option>3 Guests</option><option>4 Guests</option>
+              <option>5 Guests</option><option>6 Guests</option>
+              <option>7 Guests</option><option>8+ Guests (Private Dining)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Location</label>
+            <select class="form-select">
+              <option>Mumbai — Bandra</option>
+              <option>New Delhi — Connaught Place</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Special Requests</label>
+          <textarea class="form-textarea" placeholder="Dietary requirements, allergies, occasion, seating preferences…"></textarea>
+        </div>
+        <button class="form-submit" type="submit"><span>Confirm Reservation</span></button>
+      </form>
+      <div id="form-success" class="form-success">
+        <h3>Your table is reserved ✦</h3>
+        <p>We'll send a confirmation to your email shortly. We look forward to welcoming you to Saffron Ember.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CONTACT PAGE ===== -->
+<div id="contact" class="page">
+  <div style="padding:8rem 5vw 3rem; background:linear-gradient(135deg,rgba(192,57,43,0.06),var(--dark)); border-bottom:1px solid var(--border);">
+    <span class="section-label">Get in Touch</span>
+    <h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,7vw,5rem);font-weight:300;line-height:0.95;color:var(--white);">We'd Love to<br><em style="color:var(--saffron);font-style:italic;">Hear from You</em></h1>
+  </div>
+
+  <div class="contact-layout">
+    <div class="fade-in">
+      <span class="section-label">Find Us</span>
+      <h2 class="section-title" style="font-size:2rem;margin-bottom:1rem;">Visit the<br><em>Restaurant</em></h2>
+      <div class="contact-map-wrap" style="margin:1.5rem 0 2rem;">
+        <div class="map-placeholder">
+          <span class="map-placeholder-icon">📍</span>
+          <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--cream);margin-bottom:0.5rem;">14, Linking Road, Bandra West</p>
+          <p>Mumbai 400050, Maharashtra</p>
+        </div>
+      </div>
+      <div class="contact-items">
+        <div class="contact-item">
+          <span class="contact-item-icon">📞</span>
+          <div>
+            <div class="contact-item-label">Phone</div>
+            <div class="contact-item-value">+91 22 4567 8900 (Mumbai)<br>+91 11 4567 8901 (New Delhi)</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-icon">✉️</span>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value">hello@saffronember.in<br>reservations@saffronember.in</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-icon">🕐</span>
+          <div>
+            <div class="contact-item-label">Hours</div>
+            <div class="contact-item-value">Tue–Sun: Lunch 12–3 PM, Dinner 7–11 PM<br>Monday: Closed</div>
+          </div>
+        </div>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-link" title="Instagram">📷</a>
+        <a href="#" class="social-link" title="Facebook">f</a>
+        <a href="#" class="social-link" title="Twitter">𝕏</a>
+        <a href="#" class="social-link" title="YouTube">▶</a>
+      </div>
+    </div>
+
+    <div class="fade-in" style="transition-delay:0.15s;">
+      <span class="section-label" style="margin-bottom:1.5rem;display:block;">Send a Message</span>
+      <form id="contact-form" style="margin-top:1rem;">
+        <div class="form-group">
+          <label class="form-label">Your Name</label>
+          <input class="form-input" type="text" placeholder="Full name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input class="form-input" type="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Subject</label>
+          <select class="form-select">
+            <option>General Inquiry</option>
+            <option>Table Reservation</option>
+            <option>Private Event</option>
+            <option>Press & Media</option>
+            <option>Feedback</option>
+            <option>Catering</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-textarea" placeholder="How can we help you?" style="min-height:140px;" required></textarea>
+        </div>
+        <button class="form-submit" type="submit" onclick="this.innerHTML='<span>Message Sent ✦</span>';this.style.background='linear-gradient(135deg,#1a5c1a,#2e8b2e)';return false;">
+          <span>Send Message</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div><div class="footer-brand-name">SAFFRON EMBER</div><div class="footer-brand-sub">Premium Indian Fusion</div><p class="footer-brand-desc">Where ancient spice routes meet modern culinary vision.</p></div>
+      <div><div class="footer-col-title">Navigate</div><ul class="footer-links"><li><a href="#" data-page="home">Home</a></li><li><a href="#" data-page="about">About</a></li><li><a href="#" data-page="menu">Menu</a></li><li><a href="#" data-page="gallery">Gallery</a></li></ul></div>
+      <div><div class="footer-col-title">Visit</div><ul class="footer-links"><li><a href="#" data-page="reservation">Reserve Table</a></li></ul></div>
+      <div><div class="footer-col-title">Hours</div><ul class="footer-links"><li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Lunch: 12PM – 3PM</li><li style="color:var(--text-muted);font-size:0.82rem;font-weight:300;">Dinner: 7PM – 11PM</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span class="footer-copy">© 2024 Saffron Ember. All rights reserved.</span><span class="footer-tagline">"Where Tradition Meets Fire"</span></div>
+  </footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
